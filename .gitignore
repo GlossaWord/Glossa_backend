@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+
+# Environment & Secrets (NEVER commit .env or API keys)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Database local dumps & mounted data folders
+pgdata/
+postgres-data/
+*.sql
+*.sqlite
+*.db
+
+# Logs & OS
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE (keep .idea only if needed, ignore local workspace)
+.idea/workspace.xml
+.vscode/
+
+# Local research/credentials notes
+glossaresearch.md
