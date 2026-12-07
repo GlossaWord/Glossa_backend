@@ -18,6 +18,7 @@ build/
 pgdata/
 postgres-data/
 *.sql
+!prisma/migrations/**/*.sql
 *.sqlite
 *.db
 
